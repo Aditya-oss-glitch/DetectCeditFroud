@@ -1,0 +1,322 @@
+{
+  "dataset": {
+    "rows": 284807,
+    "columns": 31,
+    "missing_by_column": {
+      "Time": 0,
+      "V1": 0,
+      "V2": 0,
+      "V3": 0,
+      "V4": 0,
+      "V5": 0,
+      "V6": 0,
+      "V7": 0,
+      "V8": 0,
+      "V9": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "V17": 0,
+      "V18": 0,
+      "V19": 0,
+      "V20": 0,
+      "V21": 0,
+      "V22": 0,
+      "V23": 0,
+      "V24": 0,
+      "V25": 0,
+      "V26": 0,
+      "V27": 0,
+      "V28": 0,
+      "Amount": 0,
+      "Class": 0
+    },
+    "missing_total": 0,
+    "duplicate_rows": 1081,
+    "legitimate": 284315,
+    "fraud": 492,
+    "fraud_percentage": 0.1727485630620034,
+    "matches_published_ulb_kaggle": true,
+    "published_rows": 284807,
+    "published_fraud": 492
+  },
+  "duplicates_removed": 1081,
+  "split_counts": {
+    "train": {
+      "rows": 226980,
+      "legitimate": 226602,
+      "fraud": 378
+    },
+    "validation": {
+      "rows": 45396,
+      "legitimate": 45320,
+      "fraud": 76
+    },
+    "test": {
+      "rows": 56746,
+      "legitimate": 56651,
+      "fraud": 95
+    }
+  },
+  "validation_comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9736981231826592,
+      "precision": 0.05422647527910686,
+      "recall": 0.8947368421052632,
+      "f1": 0.10225563909774436,
+      "roc_auc": 0.9749143517443212,
+      "pr_auc": 0.8138795553354512,
+      "confusion_matrix": [
+        [
+          44134,
+          1186
+        ],
+        [
+          8,
+          68
+        ]
+      ],
+      "true_negative": 44134,
+      "false_positive": 1186,
+      "false_negative": 8,
+      "true_positive": 68,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9998    0.9738    0.9867     45320\n  Fraudulent     0.0542    0.8947    0.1023        76\n\n    accuracy                         0.9737     45396\n   macro avg     0.5270    0.9343    0.5445     45396\nweighted avg     0.9982    0.9737    0.9852     45396\n"
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9887435016300996,
+      "precision": 0.10951526032315978,
+      "recall": 0.8026315789473685,
+      "f1": 0.19273301737756715,
+      "roc_auc": 0.899451851163655,
+      "pr_auc": 0.36472294010499867,
+      "confusion_matrix": [
+        [
+          44824,
+          496
+        ],
+        [
+          15,
+          61
+        ]
+      ],
+      "true_negative": 44824,
+      "false_positive": 496,
+      "false_negative": 15,
+      "true_positive": 61,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9997    0.9891    0.9943     45320\n  Fraudulent     0.1095    0.8026    0.1927        76\n\n    accuracy                         0.9887     45396\n   macro avg     0.5546    0.8958    0.5935     45396\nweighted avg     0.9982    0.9887    0.9930     45396\n"
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.999603489294211,
+      "precision": 0.9142857142857143,
+      "recall": 0.8421052631578947,
+      "f1": 0.8767123287671232,
+      "roc_auc": 0.9551117491986807,
+      "pr_auc": 0.8741486624200824,
+      "confusion_matrix": [
+        [
+          45314,
+          6
+        ],
+        [
+          12,
+          64
+        ]
+      ],
+      "true_negative": 45314,
+      "false_positive": 6,
+      "false_negative": 12,
+      "true_positive": 64,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9997    0.9999    0.9998     45320\n  Fraudulent     0.9143    0.8421    0.8767        76\n\n    accuracy                         0.9996     45396\n   macro avg     0.9570    0.9210    0.9383     45396\nweighted avg     0.9996    0.9996    0.9996     45396\n"
+    },
+    {
+      "model": "Support Vector Machine",
+      "accuracy": 0.9789188474755485,
+      "precision": 0.06686332350049164,
+      "recall": 0.8947368421052632,
+      "f1": 0.12442817932296432,
+      "roc_auc": 0.9735593673061737,
+      "pr_auc": 0.8136174153745357,
+      "confusion_matrix": [
+        [
+          44371,
+          949
+        ],
+        [
+          8,
+          68
+        ]
+      ],
+      "true_negative": 44371,
+      "false_positive": 949,
+      "false_negative": 8,
+      "true_positive": 68,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9998    0.9791    0.9893     45320\n  Fraudulent     0.0669    0.8947    0.1244        76\n\n    accuracy                         0.9789     45396\n   macro avg     0.5333    0.9369    0.5569     45396\nweighted avg     0.9983    0.9789    0.9879     45396\n"
+    },
+    {
+      "model": "AdaBoost",
+      "accuracy": 0.9772887479073046,
+      "precision": 0.06232813932172319,
+      "recall": 0.8947368421052632,
+      "f1": 0.11653813196229648,
+      "roc_auc": 0.9696128698843313,
+      "pr_auc": 0.8302727080934159,
+      "confusion_matrix": [
+        [
+          44297,
+          1023
+        ],
+        [
+          8,
+          68
+        ]
+      ],
+      "true_negative": 44297,
+      "false_positive": 1023,
+      "false_negative": 8,
+      "true_positive": 68,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9998    0.9774    0.9885     45320\n  Fraudulent     0.0623    0.8947    0.1165        76\n\n    accuracy                         0.9773     45396\n   macro avg     0.5311    0.9361    0.5525     45396\nweighted avg     0.9982    0.9773    0.9870     45396\n"
+    }
+  ],
+  "imbalance_comparison": [
+    {
+      "model": "No rebalancing",
+      "accuracy": 0.9993611771962287,
+      "precision": 0.9122807017543859,
+      "recall": 0.6842105263157895,
+      "f1": 0.7819548872180451,
+      "roc_auc": 0.9684616992613927,
+      "pr_auc": 0.8225661649123786,
+      "confusion_matrix": [
+        [
+          45315,
+          5
+        ],
+        [
+          24,
+          52
+        ]
+      ],
+      "true_negative": 45315,
+      "false_positive": 5,
+      "false_negative": 24,
+      "true_positive": 52,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9995    0.9999    0.9997     45320\n  Fraudulent     0.9123    0.6842    0.7820        76\n\n    accuracy                         0.9994     45396\n   macro avg     0.9559    0.8421    0.8908     45396\nweighted avg     0.9993    0.9994    0.9993     45396\n"
+    },
+    {
+      "model": "Class weights",
+      "accuracy": 0.9736981231826592,
+      "precision": 0.05422647527910686,
+      "recall": 0.8947368421052632,
+      "f1": 0.10225563909774436,
+      "roc_auc": 0.9749143517443212,
+      "pr_auc": 0.8138795553354512,
+      "confusion_matrix": [
+        [
+          44134,
+          1186
+        ],
+        [
+          8,
+          68
+        ]
+      ],
+      "true_negative": 44134,
+      "false_positive": 1186,
+      "false_negative": 8,
+      "true_positive": 68,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9998    0.9738    0.9867     45320\n  Fraudulent     0.0542    0.8947    0.1023        76\n\n    accuracy                         0.9737     45396\n   macro avg     0.5270    0.9343    0.5445     45396\nweighted avg     0.9982    0.9737    0.9852     45396\n"
+    },
+    {
+      "model": "SMOTE (train only)",
+      "accuracy": 0.9714512291831879,
+      "precision": 0.0508100147275405,
+      "recall": 0.9078947368421053,
+      "f1": 0.09623430962343096,
+      "roc_auc": 0.9732391299298555,
+      "pr_auc": 0.8138214194859908,
+      "confusion_matrix": [
+        [
+          44031,
+          1289
+        ],
+        [
+          7,
+          69
+        ]
+      ],
+      "true_negative": 44031,
+      "false_positive": 1289,
+      "false_negative": 7,
+      "true_positive": 69,
+      "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9998    0.9716    0.9855     45320\n  Fraudulent     0.0508    0.9079    0.0962        76\n\n    accuracy                         0.9715     45396\n   macro avg     0.5253    0.9397    0.5409     45396\nweighted avg     0.9983    0.9715    0.9840     45396\n"
+    }
+  ],
+  "accuracy_explanation": "Random Forest has the highest validation accuracy (0.9996). Its fraud recall is 0.8421 and its fraud precision is 0.9143. Random Forest has the best selection score, with F1 0.8767, recall 0.8421, and precision 0.9143. Accuracy is a weak guide here because predicting 'legitimate' for almost every row is correct for more than 99% of transactions and still misses the frauds. Recall measures the share of real frauds that were caught. Precision measures how many of the fraud alerts were real frauds.",
+  "imbalance_explanation": "On the validation split, logistic regression with 'No rebalancing' had the highest F1-score (0.7820). SMOTE, when used, was applied only to training rows.",
+  "selected_model": "Random Forest",
+  "selection_rule": "Highest validation F1, then PR-AUC, then recall, then precision.",
+  "imbalance_strategy": "class_weight=balanced_subsample",
+  "tuning": {
+    "method": "RandomizedSearchCV",
+    "scoring": "f1",
+    "cv": "StratifiedKFold with 3 shuffled folds on the training set only",
+    "n_iter": 4,
+    "best_params": {
+      "n_estimators": 40,
+      "min_samples_leaf": 4,
+      "max_features": "sqrt",
+      "max_depth": 20
+    },
+    "best_cv_f1": 0.8421587119492605,
+    "parameter_notes": {
+      "n_estimators": "Number of trees whose votes are averaged.",
+      "max_depth": "Depth limit for each tree.",
+      "min_samples_leaf": "Minimum rows required to form a leaf.",
+      "max_features": "How many features a split is allowed to consider."
+    }
+  },
+  "test_metrics": {
+    "model": "Random Forest",
+    "accuracy": 0.9995065731505305,
+    "precision": 0.9466666666666667,
+    "recall": 0.7473684210526316,
+    "f1": 0.8352941176470589,
+    "roc_auc": 0.9294816182926114,
+    "pr_auc": 0.8087173676755196,
+    "confusion_matrix": [
+      [
+        56647,
+        4
+      ],
+      [
+        24,
+        71
+      ]
+    ],
+    "true_negative": 56647,
+    "false_positive": 4,
+    "false_negative": 24,
+    "true_positive": 71,
+    "classification_report": "              precision    recall  f1-score   support\n\n  Legitimate     0.9996    0.9999    0.9998     56651\n  Fraudulent     0.9467    0.7474    0.8353        95\n\n    accuracy                         0.9995     56746\n   macro avg     0.9731    0.8736    0.9175     56746\nweighted avg     0.9995    0.9995    0.9995     56746\n"
+  },
+  "probability_available": true,
+  "runtime_seconds": 111.47147995897103,
+  "versions": {
+    "python": "3.13.15",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0"
+  },
+  "random_state": 42
+}
